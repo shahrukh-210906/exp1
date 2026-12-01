@@ -3,4 +3,3 @@ __pycache__/
 *.pyc
 data/
 mlruns/
-helloJi.py
